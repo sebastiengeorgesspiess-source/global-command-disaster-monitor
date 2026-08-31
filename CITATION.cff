@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the archived Zenodo release."
+title: "Global Command & Disaster Monitor"
+type: software
+authors:
+  - family-names: "Spiess"
+    given-names: "Sebastien"
+version: "5.2.0"
+date-released: "2026-08-29"
+url: "https://sebastienspiess.ch/monitor/"
+license: "MIT"
