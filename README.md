@@ -3,6 +3,8 @@
 Scientific software release **5.2.0** of the public dashboard at
 <https://sebastienspiess.ch/monitor/>.
 
+Archived release: <https://doi.org/10.5281/zenodo.22165392>
+
 ## Purpose
 
 The application supports global situational awareness by keeping distinct
@@ -71,4 +73,3 @@ archive or source code.
 ## Author
 
 Sebastien Spiess, Switzerland.
-
