@@ -281,7 +281,8 @@ def country_brief(iso3):
 @app.get("/api/release")
 def release():
     return jsonify({"release":"5.2.0","released_at":load_cache().get("generated_at"),"title":"Global Command & Disaster Monitor",
-                    "author":"Sebastien Spiess","doi":None,"doi_status":"not deposited","url":"https://sebastienspiess.ch/monitor/"})
+                    "author":"Sebastien Spiess","doi":"10.5281/zenodo.22165392","doi_status":"published",
+                    "archive_url":"https://zenodo.org/records/22165392","url":"https://sebastienspiess.ch/monitor/"})
 
 @app.get("/api/changelog")
 def changelog():
@@ -294,7 +295,7 @@ def changelog():
 
 @app.get("/api/citation.bib")
 def citation():
-    return Response("""@software{SpiessDisasterMonitor2026,\n  author={Spiess, Sebastien},\n  title={Global Command and Disaster Monitor},\n  year={2026},\n  version={5.2.0},\n  url={https://sebastienspiess.ch/monitor/}\n}\n""",mimetype="application/x-bibtex")
+    return Response("""@software{SpiessDisasterMonitor2026,\n  author={Spiess, Sebastien},\n  title={Global Command and Disaster Monitor},\n  year={2026},\n  version={5.2.0},\n  doi={10.5281/zenodo.22165392},\n  url={https://zenodo.org/records/22165392}\n}\n""",mimetype="application/x-bibtex")
 
 @app.get("/methods/")
 def methods():
