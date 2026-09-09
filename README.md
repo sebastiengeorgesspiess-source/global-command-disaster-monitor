@@ -1,7 +1,11 @@
 # Global Command & Disaster Monitor
 
-Scientific software release **5.2.0** of the public dashboard at
-<https://sebastienspiess.ch/monitor/>.
+The public dashboard at <https://sebastienspiess.ch/monitor/> was updated to **5.3.0 on 9 September 2026**.
+Read the [corrections, verification results and deployment fingerprints](CHANGELOG.md).
+
+This documentation update does not synchronize the application source files.
+The repository retains its existing source snapshot; the archived scientific release is **5.2.0**.
+The description below distinguishes that earlier implementation from the corrected live deployment.
 
 Archived release: <https://doi.org/10.5281/zenodo.22165392>
 
@@ -26,8 +30,10 @@ FIRMS detections are satellite observations of thermal anomalies, not unique
 or confirmed fires. Clouds and orbital sampling can hide activity, while gas
 flares, volcanoes, and other heat sources can produce detections. The source
 observations use nominal 375 m VIIRS pixels at nadir and are aggregated into
-0.5-degree cells only for display. Counts and acquisition timestamps remain
-available in each published feature.
+0.5-degree display cells. The earlier implementation retained a cell's latest
+acquisition timestamp, not enough information for exact observation-level
+filtering. Live 5.3.0 corrects this by filtering retained observations before
+aggregation; see [the changelog](CHANGELOG.md).
 
 The GWIS Fire Weather Index describes weather-driven fire danger and does not
 predict ignition. Burned-area and fire-perimeter products describe mapped
@@ -43,8 +49,10 @@ redistributed in this software archive. NASA credentials, API tokens, private
 keys, environment files, server logs, and backup files are explicitly excluded.
 
 At runtime, the application obtains current records from the original official
-services. Publication is atomic: a failed required source refresh preserves the
-previous verified cache. The live evidence endpoint exposes source status and
+services. In the earlier implementation, a failed required source refresh
+preserved the whole previous cache. Live 5.3.0 instead updates sources
+independently and exposes retained, failed and stale states; the combined
+cache is still replaced atomically. The live evidence endpoint exposes source status and
 the SHA-256 digest of the current generated artifact.
 
 ## Runtime
