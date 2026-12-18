@@ -1,9 +1,29 @@
 # Global Command & Disaster Monitor
 
+## How far apart are two observations?
+
+Two points a degree apart on the equator are about 111 km apart, even when the interval crosses the date line. A close pair is a reason to look at source records. It cannot establish that a quake and an alert describe the same incident.
+
+[Open the related dashboard or methods page](https://sebastienspiess.ch/monitor/methods/)
+
+### Local check · 18 December 2026
+
+From the repository root, use Flask to check coincident points, the date line and polar convergence with the network scheduler disabled.
+
+~~~sh
+python test_distance.py
+~~~
+
+### Background map
+
+The source copy starts without a background tile layer. To enable one, configure **window.observatoryTiles.dark** with an authorised dark tile URL template before the map script runs. Keep provider credentials on the server and check the required attribution when changing providers.
+
+Earlier release manifests and citations refer to their dated snapshots. The local check covers the source in this branch.
+
 The public dashboard at <https://sebastienspiess.ch/monitor/> was updated to **5.3.0 on 9 September 2026**.
 Read the [corrections, verification results and deployment fingerprints](CHANGELOG.md).
 
-This documentation update does not synchronize the application source files.
+The September documentation update recorded production changes separately from the archived application.
 The repository retains its existing source snapshot; the archived scientific release is **5.2.0**.
 The description below distinguishes that earlier implementation from the corrected live deployment.
 
