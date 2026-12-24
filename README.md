@@ -1,5 +1,11 @@
 # Global Command & Disaster Monitor
 
+## Browser interface · 24 December 2026
+
+Replay a selected time window, filter by hazard, and inspect a regional summary and individual observations.
+
+See the [interface code and integration notes](interface/README.md) or [open the website](https://sebastienspiess.ch/monitor/). This source update is separate from the dated research releases below. It does not include a dataset or change the archived methodology.
+
 ## How far apart are two observations?
 
 Two points a degree apart on the equator are about 111 km apart, even when the interval crosses the date line. A close pair is a reason to look at source records. It cannot establish that a quake and an alert describe the same incident.

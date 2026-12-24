@@ -1,5 +1,9 @@
 # Changelog
 
+## 2026-12-24 · Browser interface
+
+Replay a selected time window, filter by hazard, and inspect a regional summary and individual observations. See [the integration notes](interface/README.md) for the required data and a manual check. Earlier release files remain in place.
+
 ## 5.3.0 — live deployment, 2026-09-09
 
 This entry documents the corrections deployed to [the public monitor](https://sebastienspiess.ch/monitor/). It does not claim that this documentation-only commit synchronizes the repository's application files with that deployment.
